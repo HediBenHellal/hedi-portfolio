@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz HTML - Portfolio</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <div class="header-container">
+    <a href="../index.html" class="logo">Hedi</a>
+
+    <nav class="navigation">
+      <a href="../index.html">Home</a>
+      <a href="education.html">Education</a>
+      <a href="skills.html">Skills</a>
+      <a href="experience.html">Experience</a>
+      <a href="project.html">Projects</a>
+      <a href="certfications.html">Certifications</a>
+      <a href="contact.html">Contact</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="temoignage.html">Testimony</a>
+    </nav>
+  </div>
+</header>
+
+
+<section class="quiz">
+  <h1>Quiz HTML</h1>
+  <p class="quiz-subtitle">
+    Testez vos connaissances sur les bases du HTML et du Web.
+  </p>
+
+  <div class="quiz-container">
+    <form id="quizForm">
+
+      <!-- Q1 -->
+      <div class="question">
+        <h3>1. Que signifie HTML ?</h3>
+        <label><input type="radio" name="q1" value="a"> HyperText Markup Language</label>
+        <label><input type="radio" name="q1" value="b"> Hyperlinks and Text Markup Language</label>
+        <label><input type="radio" name="q1" value="c"> Home Tool Markup Language</label>
+      </div>
+
+      <!-- Q2 -->
+      <div class="question">
+        <h3>2. Qui établit les normes du Web ?</h3>
+        <label><input type="radio" name="q2" value="a"> Le Consortium World Wide Web (W3C)</label>
+        <label><input type="radio" name="q2" value="b"> Google</label>
+        <label><input type="radio" name="q2" value="c"> Microsoft</label>
+      </div>
+
+      <!-- Q3 -->
+      <div class="question">
+        <h3>3. Choisissez l'élément HTML correct pour le plus grand titre :</h3>
+        <label><input type="radio" name="q3" value="a"> &lt;h1&gt;</label>
+        <label><input type="radio" name="q3" value="b"> &lt;h6&gt;</label>
+        <label><input type="radio" name="q3" value="c"> &lt;heading&gt;</label>
+      </div>
+
+      <!-- Q4 -->
+      <div class="question">
+        <h3>4. Quel est l'élément HTML correct pour insérer un saut de ligne ?</h3>
+        <label><input type="radio" name="q4" value="a"> &lt;br&gt;</label>
+        <label><input type="radio" name="q4" value="b"> &lt;break&gt;</label>
+        <label><input type="radio" name="q4" value="c"> &lt;lb&gt;</label>
+      </div>
+
+      <!-- Q5 -->
+      <div class="question">
+        <h3>5. Quelle est la syntaxe HTML correcte pour ajouter une couleur de fond ?</h3>
+        <label><input type="radio" name="q5" value="a"> &lt;body style="background-color:yellow;"&gt;</label>
+        <label><input type="radio" name="q5" value="b"> &lt;background&gt;yellow&lt;/background&gt;</label>
+        <label><input type="radio" name="q5" value="c"> &lt;body bg="yellow"&gt;</label>
+      </div>
+
+      <!-- Q6 -->
+      <div class="question">
+        <h3>6. Choisissez l'élément HTML correct pour définir un texte important :</h3>
+        <label><input type="radio" name="q6" value="a"> &lt;strong&gt;</label>
+        <label><input type="radio" name="q6" value="b"> &lt;i&gt;</label>
+        <label><input type="radio" name="q6" value="c"> &lt;important&gt;</label>
+      </div>
+
+      <!-- Q7 -->
+      <div class="question">
+        <h3>7. Comment pouvez-vous créer une liste numérotée ?</h3>
+        <label><input type="radio" name="q7" value="a"> &lt;ol&gt;</label>
+        <label><input type="radio" name="q7" value="b"> &lt;ul&gt;</label>
+        <label><input type="radio" name="q7" value="c"> &lt;list&gt;</label>
+      </div>
+
+      <!-- Q8 -->
+      <div class="question">
+        <h3>8. Quel est le code HTML correct pour créer un lien hypertexte ?</h3>
+        <label><input type="radio" name="q8" value="a"> &lt;a href="https://example.com"&gt;Link&lt;/a&gt;</label>
+        <label><input type="radio" name="q8" value="b"> &lt;a&gt;https://example.com&lt;/a&gt;</label>
+        <label><input type="radio" name="q8" value="c"> &lt;link&gt;https://example.com&lt;/link&gt;</label>
+      </div>
+
+      <!-- Q9 -->
+      <div class="question">
+        <h3>9. Quel caractère est utilisé pour indiquer une balise de fermeture ?</h3>
+        <label><input type="radio" name="q9" value="a"> /</label>
+        <label><input type="radio" name="q9" value="b"> *</label>
+        <label><input type="radio" name="q9" value="c"> ^</label>
+      </div>
+
+      <!-- Q10 -->
+      <div class="question">
+        <h3>10. Comment pouvez-vous créer une liste à puces ?</h3>
+        <label><input type="radio" name="q10" value="a"> &lt;ul&gt;</label>
+        <label><input type="radio" name="q10" value="b"> &lt;ol&gt;</label>
+        <label><input type="radio" name="q10" value="c"> &lt;list&gt;</label>
+      </div>
+
+      <button type="button" onclick="calculateScore()">Valider le quiz</button>
+
+    </form>
+
+    <div id="result"></div>
+  </div>
+</section>
+    <footer class="footer">
+  <div class="footer-container">
+    <p>© 2026 Hedi Ben Hlel. All rights reserved.</p>
+
+    <div class="footer-social">
+                <a href="https://www.linkedin.com/in/hedi-ben-hellal-79a986224/"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://www.instagram.com/hedi_hellal/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://github.com/HediBenHellal"><i class="fa-brands fa-github"></i></a>
+    </div>
+  </div>
+</footer>
+    <script src="../quiz.js"></script>
+</body>
+</html>
